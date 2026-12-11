@@ -1,0 +1,388 @@
+{
+  "main": {
+    "id": "13abf4f88fe4ded0",
+    "type": "split",
+    "children": [
+      {
+        "id": "ec5af5430178b80a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2d0a0e5bf576df41",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Хобби/Кинематограф/Кино/Быстрее пули.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Быстрее пули"
+            }
+          },
+          {
+            "id": "4bef7989b5259e13",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Хобби/Кинематограф/Режиссёры/Гай Ричи.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Гай Ричи"
+            }
+          },
+          {
+            "id": "95eed042b793f99f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Хобби/Кинематограф/Режиссёры/Дэвид Линч.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Дэвид Линч"
+            }
+          },
+          {
+            "id": "1eb7a1466e4fdc3a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Хобби/Кинематограф/Режиссёры/Дэвид Линч.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Дэвид Линч"
+            }
+          },
+          {
+            "id": "27defd7fe9ad3a80",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Хобби/Кинематограф/Режиссёры/Ридли Скотт.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ридли Скотт"
+            }
+          },
+          {
+            "id": "57f4f7ce15f04d37",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Хобби/Кинематограф/Сериалы/Триггер.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Триггер"
+            }
+          },
+          {
+            "id": "1552b6bb517f6b2b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Хобби/Кинематограф/Кино/Экзорцист Ватикана.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Экзорцист Ватикана"
+            }
+          },
+          {
+            "id": "2ad4eee32dfd9c24",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Заметки всякие/Посмотреть кино и сделать обзор.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Посмотреть кино и сделать обзор"
+            }
+          },
+          {
+            "id": "cc483ea4fe3585b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Заметки всякие/Посмотреть кино.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Посмотреть кино"
+            }
+          },
+          {
+            "id": "c675c9286ec6e918",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Заметки всякие/Приём АД.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Приём АД"
+            }
+          },
+          {
+            "id": "0c6fc5927b7fd1a0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Заметки всякие/Приём АД.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Приём АД"
+            }
+          },
+          {
+            "id": "c253c9322dda106e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Заметки всякие/Приём АД.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Приём АД"
+            }
+          }
+        ],
+        "currentTab": 11
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "38455229981e93b5",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "250904b3bdc3b1ed",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Файловый менеджер"
+        }
+      },
+      {
+        "id": "168206201c417bfc",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": true,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Поиск"
+        }
+      },
+      {
+        "id": "92110dece61ea2ea",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "alphabetical",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Теги"
+        }
+      },
+      {
+        "id": "2d7991745bdf77a5",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Закладки"
+        }
+      },
+      {
+        "id": "6c56a7fc47863230",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Все свойства"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "8cd087d68beaa6a3",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "f06ed3c709ed742e",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Обратные ссылки"
+        }
+      },
+      {
+        "id": "fcb57d5488c88bdb",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Знания/Здоровье/Психические заболевания/Приобретённые/ОКР.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Исходящие ссылки"
+        }
+      },
+      {
+        "id": "bc58ed77090c6a7b",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Знания/Здоровье/Психические заболевания/Приобретённые/ОКР.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Структура"
+        }
+      },
+      {
+        "id": "4f938b439bf71ed7",
+        "type": "leaf",
+        "state": {
+          "type": "calendar",
+          "state": {},
+          "icon": "calendar-with-checkmark",
+          "title": "Calendar"
+        }
+      }
+    ],
+    "currentTab": 3
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "iconic:Открыть свод правил": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "c253c9322dda106e",
+  "lastOpenFiles": [
+    "Заметки всякие/Приём АД.md",
+    "Заметки всякие/Посмотреть кино.md",
+    "Заметки всякие/Сделать статьи.md",
+    "Заметки всякие/Идея приложения.md",
+    "Заметки всякие/Купить в новую квартиру.md",
+    "Хобби/Медиа/Сериалы/Молодой Шерлок.md",
+    "Хобби/Медиа/Кино/Дежа вю.md",
+    "Характеристика/Натальная карта Сергей.md",
+    "Характеристика/Натальная карта Александра.md",
+    "Заметки всякие/Замеры.md",
+    "Хобби/Медиа/Кино/Робин Гуд.md",
+    "Хобби/Медиа/Кино/Школьный автобус.md",
+    "Хобби/Медиа/Кино/Выход 8.md",
+    "Хобби/Медиа/Кино/Хищник планета смерти.md",
+    "Хобби/Медиа/Сериалы/Декстер.md",
+    "Знания/Биологическая система/15_Нейромедиаторы/Дофамин.md",
+    "Хобби/Медиа/Кино/Трассса 60.md",
+    "Память.md",
+    "Заметки всякие/Перенос ссылок.md",
+    "Хобби/Медиа/Кино/Фантастические твари Тайны Дамблдора.md",
+    "Хобби/Медиа/Кино/Фантастические твари и где они обитают.md",
+    "Хобби/Медиа/Кино/Фантастические твари Преступления Грин-де-Вальда.md",
+    "Заметки всякие/Посмотреть кино и сделать обзор.md",
+    "Хобби/Медиа/Кино/Криминальное чтиво.md",
+    "Хобби/Медиа/Кино/Большая игра.md",
+    "Хобби/Медиа/Кино/Залечь на дно в Брюгге.md",
+    "Хобби/Медиа/Сериалы/отредактировано",
+    "Хобби/Медиа/Сериалы/Без названия",
+    "Хобби/Медиа/Кино/Отредактировано",
+    "Хобби/Медиа/Кино/Без названия",
+    "Хобби/Кинематограф/Актёры",
+    "Работа/SUNLIGHT/FIles/Pasted image 20241031215232.png",
+    "Работа/SUNLIGHT/FIles/Pasted image 20241106201648.png",
+    "Работа/SUNLIGHT/FIles/Pasted image 20250617211305.png",
+    "Работа/SUNLIGHT/FIles/Pasted image 20250827143333.png",
+    "Работа/SUNLIGHT/FIles/Pasted image 20251002221030.png",
+    "Работа/SUNLIGHT/FIles/Pasted image 20241014205406.png",
+    "Работа/SUNLIGHT/FIles/Pasted image 20241014205438.png",
+    "Работа/SUNLIGHT/FIles/Pasted image 20240926145214.png",
+    "Ябаные файлы/IMG_6842.jpeg",
+    "Характеристика/Тип личности Александра.pdf",
+    "Характеристика/Тип личности Сергей.pdf",
+    "Хобби/Кинематограф/Кино",
+    "Хобби/Кинематограф/Режиссёры",
+    "Хобби/Кино/Искатели могил",
+    "Ябаные файлы/Pasted image 20251104001602.jpg",
+    "Без названия.canvas"
+  ]
+}

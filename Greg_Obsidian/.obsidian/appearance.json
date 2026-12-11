@@ -1,0 +1,9 @@
+{
+  "cssTheme": "Encore",
+  "accentColor": "#fecb3e",
+  "interfaceFontFamily": "Noteworthy",
+  "textFontFamily": "Futura",
+  "baseFontSize": 12,
+  "theme": "system",
+  "showRibbon": true
+}

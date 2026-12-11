@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "RiSafe2Line",
+      "RiStore3Line",
+      "RiLineChartLine",
+      "RaMeatHook",
+      "🕳"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "debugMode": false
+  },
+  "Ежедневник": "RaBook",
+  "Здоровье": "RaHeartburn",
+  "YouTube": "RiYoutubeFill",
+  "Заметки всякие": "RiGhost2Fill",
+  "Характеристика": "RaArcher",
+  "Цели и достижения": "RiTreasureMapFill",
+  "Ябаные файлы": "FarFile",
+  "Шаблоны": "RiSaveFill",
+  "Знания": "📚",
+  "Знания/Программирование": "RiCodeBoxFill",
+  "Знания/Управление": "👨‍🏫",
+  "Хобби/Кино.md": "🎞",
+  "Хобби": "RaMeatHook",
+  "Дэшборд.md": "RiLineChartLine",
+  "Хобби/Склад заметок": "RiSafe2Line"
+}

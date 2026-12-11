@@ -1,0 +1,432 @@
+{
+  "main": {
+    "id": "862cd6e0af6a1c40",
+    "type": "split",
+    "children": [
+      {
+        "id": "6db1874e9f51703a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "04a89577d04b35dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ежедневник/2025-04-02.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-04-02"
+            }
+          },
+          {
+            "id": "092a4fbaa9f0bc06",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Сотрудники/Анисимов Александр.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Анисимов Александр"
+            }
+          },
+          {
+            "id": "626ca4909a9bf384",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Сотрудники/Повышение.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Повышение"
+            }
+          },
+          {
+            "id": "02ba5058611d6eca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Сотрудники/Анисимов Александр.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Анисимов Александр"
+            }
+          },
+          {
+            "id": "65ef005ad268ca1e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Сотрудники/Повышения команды.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Повышения команды"
+            }
+          },
+          {
+            "id": "73d6dc35658f9fae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Проекты/Архитектура 2х БД.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Архитектура 2х БД"
+            }
+          },
+          {
+            "id": "a539bf6e18134c56",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Проекты/Отчёты.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Отчёты"
+            }
+          },
+          {
+            "id": "58b5ea27f42d53cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Проекты/Не актуально/Архитектура 2х БД.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Архитектура 2х БД"
+            }
+          },
+          {
+            "id": "cdefdc26c552cb94",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Проекты/УР.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "УР"
+            }
+          },
+          {
+            "id": "b81d7f248669943d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Проекты/Экстракторы и трансформы которые я не хочу трогать.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Экстракторы и трансформы которые я не хочу трогать"
+            }
+          },
+          {
+            "id": "3ad0830707762fa6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Проекты/Экстракторы и трансформы которые я не хочу трогать.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Экстракторы и трансформы которые я не хочу трогать"
+            }
+          },
+          {
+            "id": "2a1817e0642b13b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Проекты/Доменная модель.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Доменная модель"
+            }
+          },
+          {
+            "id": "c6efb83569bfcad4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Сотрудники/Лыков Евгений.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Лыков Евгений"
+            }
+          },
+          {
+            "id": "012c7a45d2deeb1c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ежедневник/2025-10-17.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-10-17"
+            }
+          }
+        ],
+        "currentTab": 13
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7378694775b06366",
+    "type": "split",
+    "children": [
+      {
+        "id": "1102b7f51731e172",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b547848f2d335074",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "625040f345485e25",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "9d4843195f4e1008",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d18dd426ee7b5cab",
+    "type": "split",
+    "children": [
+      {
+        "id": "d259ee7098ae235a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "90d2c120012316fd",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Ежедневник/2024-10-24.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 2024-10-24"
+            }
+          },
+          {
+            "id": "cc76e8a29f84e38d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Ежедневник/2024-10-24.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 2024-10-24"
+            }
+          },
+          {
+            "id": "d5958b749a861a80",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "3fdef90f09eab520",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Ежедневник/2024-10-24.md"
+              },
+              "icon": "lucide-list",
+              "title": "Структура 2024-10-24"
+            }
+          },
+          {
+            "id": "fb01d58b6f3220a4",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "89a4150baf5c6270",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          },
+          {
+            "id": "f2ff4bb53810a922",
+            "type": "leaf",
+            "state": {
+              "type": "reminder-list",
+              "state": {},
+              "icon": "clock",
+              "title": "Reminders"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "omnisearch:Omnisearch": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "012c7a45d2deeb1c",
+  "lastOpenFiles": [
+    "Проекты/Не актуально/Структура документации.md",
+    "Ежедневник/2025-10-17.md",
+    "Проекты/Не актуально/SSA.md",
+    "Проекты/Не актуально/Оптимизация EX.md",
+    "Цели и планы/План развития и трансформации Qlik.md",
+    "Цели и планы/Правила оптимизации.md",
+    "Проекты/Доменная модель.md",
+    "Проекты/Отчёты.md",
+    "Проекты/Экстракторы и трансформы которые я не хочу трогать.md",
+    "Без названия.canvas",
+    "Ежедневник/2025-10-15.md",
+    "Ежедневник/2025-10-14.md",
+    "Сотрудники/Повышения команды.md",
+    "Сотрудники/Гончаренко.md",
+    "Сотрудники/Лыков Евгений.md",
+    "Ежедневник/2025-10-03.md",
+    "FIles/Pasted image 20251002221030.png",
+    "Проекты/Кейсы багов Vizlib.md",
+    "Сотрудники/Не актуально/Мацех Станислав.md",
+    "Сотрудники/Не актуально/Петрищев Виктор.md",
+    "Ежедневник/2025-10-02.md",
+    "Проекты/План защиты.md",
+    "Проекты/Словари.md",
+    "Ежедневник/2025-09-30.md",
+    "Ежедневник/2025-09-29.md",
+    "Ежедневник/2025-09-26.md",
+    "Ежедневник/2025-09-18.md",
+    "Ежедневник/2025-09-16.md",
+    "Проекты/Не актуально",
+    "FIles/Pasted image 20250827143333.png",
+    "FIles/Pasted image 20250617211305.png",
+    "FIles/Pasted image 20241014205326.png",
+    "FIles/Pasted image 20241014205406.png",
+    "FIles/Pasted image 20241014205438.png",
+    "FIles/Pasted image 20241014204257.png",
+    "FIles/Pasted image 20241007154418.png",
+    "FIles/Pasted image 20241007154221.png",
+    "FIles/Pasted image 20241003113951.png",
+    "Проекты/ПВК",
+    "Сотрудники/Не актуально",
+    "Цели и планы/Реализованные",
+    "Цели и планы",
+    "Сотрудники",
+    "Проекты",
+    "Ежедневник",
+    "Teamplates",
+    "FIles"
+  ]
+}
